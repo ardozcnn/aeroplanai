@@ -1,11 +1,11 @@
 # AeroPlan AI — Drone Flight Planner & Mission Analytics
 
-AeroPlan AI is an end-to-end Python-based autonomous flight planning and AI-powered mission analytics engine for Unmanned Aerial Vehicles (UAV/Drones).
+AeroPlan AI is an end-to-end Python-based autonomous flight planning and AI-powered mission analytics engine for Unmanned Aerial Vehicles.
 
 ## Key Features
-- **Autonomous Waypoint Generation**: Creates lawnmower grid survey patterns dynamically over selected Areas of Interest (AOI).
+- **Autonomous Waypoint Generation**: Creates lawnmower grid survey patterns dynamically over selected Areas of Interest.
 - **AI Flight Duration Prediction**: Uses a Machine Learning model (RandomForest) to estimate flight time and battery draw based on distance, payload, and wind conditions.
-- **Telemetry Data Analytics**: Visualizes post-flight telemetry (Battery %, Speed, Altitude) using interactive dashboards.
+- **Telemetry Data Analytics**: Visualizes post-flight telemetry using interactive dashboards.
 - **MAVLink/QGroundControl Export**: Downloads generated waypoints as JSON mission files ready for flight controllers.
 
 ## Tech Stack
